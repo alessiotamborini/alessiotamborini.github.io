@@ -102,7 +102,12 @@ ninja.data = [{
             },},{id: "news-preprint-of-our-work-on-a-novel-application-of-metallic-ultrasound-waveguides-as-distributed-tactile-sensors-link-to-the-arxiv-preprint-link",
           title: 'Preprint of our work on a novel application of metallic ultrasound waveguides as...',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "news-npj-digital-medicine-just-published-our-paper-about-a-hemodynamic-digital-twin-model",
+          title: 'npj Digital Medicine just published our paper about a hemodynamic digital twin model....',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_17/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
